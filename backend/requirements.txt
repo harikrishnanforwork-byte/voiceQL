@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+SpeechRecognition
+sqlglot
+google-generativeai
+google-genai
+python-multipart
+pydantic
+aiofiles
+httpx
+pandas
